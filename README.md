@@ -13,7 +13,7 @@ and machine learning, and I like it best once it leaves the notebook.
 - **Building** BiteVLM, my graduation project: fine-tuning a vision-language model to write orthodontic reports from intraoral photos.
 - **Leading** [Mind Cloud](https://badrgello.github.io/projects/mind-cloud-perception), as chairman.
 - **Waiting on** reviewers for my first paper, at *BMC Pediatrics*.
-- **Open to** work in software, computer vision and AI research. [Email me](mailto:badrgalal21@gmail.com).
+- **Looking for** computer vision, AI research and software engineering roles: full-time, part-time or one-off projects. [Email me](mailto:badrgalal21@gmail.com).
 
 ### Things I've built
 
