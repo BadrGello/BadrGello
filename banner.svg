@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="badr: I like building things that actually get used.">
+  <defs>
+    <radialGradient id="lamp" cx="12%" cy="-10%" r="75%">
+      <stop offset="0" stop-color="#e8a23a" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#e8a23a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="230" rx="14" fill="#16140f"/>
+  <rect width="900" height="230" rx="14" fill="url(#lamp)"/>
+  <rect x="0.5" y="0.5" width="899" height="229" rx="13.5" fill="none" stroke="#2e2a21"/>
+
+  <!-- wordmark with the blinking cursor from the website (monospace, so the width is predictable) -->
+  <text x="48" y="62" font-family="'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#ede6d6">badr</text>
+  <rect x="94" y="46" width="11" height="20" fill="#e8a23a">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="852" y="62" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace" font-size="14" fill="#9b9384">alexandria, egypt · csed ’27</text>
+
+  <text x="46" y="128" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="54" fill="#ede6d6">Badr Elsayed Galal</text>
+
+  <text x="48" y="178" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" fill="#ede6d6">I like building things that actually get used: rovers that steer by what</text>
+  <text x="48" y="206" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" fill="#ede6d6">they see, and small tools that make my own days run smoother.</text>
+</svg>
